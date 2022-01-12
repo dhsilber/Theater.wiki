@@ -1,7 +1,0 @@
-I want to keep track of my thought process as I work through my _Theater_ project. I'm writing this first page after the fact, but hopefully I haven't lost track of too many details.
-
-This project is a full-stack application, written in Kotlin. Ideally, each commit will be something very specific and focused. I hope to have something interesting to say about most commits.
-
-Why Kotlin? I'm using it at work and I've become fascinated by its promise of interoperability. We'll see eventually if there is as much advantage to it as it seems.
-
-Why is this a full-stack app? I poked at writing a MacOS-native app, but I would have to learn a whole new set of libraries. Doing that in Kotlin rather than Objective-C would be an additional PITA. I think I just don't have the time to learn that much.
