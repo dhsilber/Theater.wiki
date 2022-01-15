@@ -1,0 +1,1 @@
+* Luminaire type needs to match a luminaire-definition name.
