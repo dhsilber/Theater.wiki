@@ -1,6 +1,20 @@
 I want to keep track of my thought process as I work through my _Theater_ project.
 
-Next up: Connect an element with an object
+Next up: Start `Luminaire` class, registered to the 'luminaire' tag.
+Next up: Get filenames and storage directory from environment variables.
+Next up: Read element attributes.
+Next up: Write element attributes.
+Next up: Create element attributes.
+Next up: Write modified XML DOM to file, with original preserved in a backup directory.
+
+For each element in the DOM, an object is created according to a map of element tags to classes. Those objects need to keep a reference to their instigating element and be stored somewhere so that they can be used later.
+
+2022-10-15
+
+Any class whose instances should be created for / associated with DOM elements will need to register a callback to handle that.
+For each element in the DOM, the appropriate callback is invoked.
+
+Simple enough, but the test for it failed... intermittently, and only when run as part of the whole suite of tests. It turned out that the mocks in `ReadTest` were not being cleared, so when `TagRegistryTest` followed `ReadTest` in the test order, it was being run against the mock, which of course did not have the functionality in it. Solution was to apply the `@ExtendWith(MockKExtension::class)` annotation to `ReadTest`.
 
 2022-01-13
 
@@ -8,7 +22,7 @@ Now registering each element in the DOM.
 
 2022-01-13
 
-I need to read in XML and associate elements with objects, but for now I'll settle for seeing that I can read the file. I'm using Read's use of the nascent TagRegistry as the hook to test that I can read an XML file. Read calls it for the root element in the DOM.
+I need to read in XML and associate elements with objects, but for now I'll settle for seeing that I can read the file. I'm using `Read`'s use of the nascent `TagRegistry` as the hook to test that I can read an XML file. `Read` calls it for the root element in the DOM.
 
 2022-01-10
 
