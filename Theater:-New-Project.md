@@ -1,10 +1,15 @@
 I want to keep track of my thought process as I work through my _Theater_ project.
 
 Next up: Start `Luminaire` class, registered to the 'luminaire' tag.
+
 Next up: Get filenames and storage directory from environment variables.
+
 Next up: Read element attributes.
+
 Next up: Write element attributes.
+
 Next up: Create element attributes.
+
 Next up: Write modified XML DOM to file, with original preserved in a backup directory.
 
 For each element in the DOM, an object is created according to a map of element tags to classes. Those objects need to keep a reference to their instigating element and be stored somewhere so that they can be used later.
