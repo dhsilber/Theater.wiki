@@ -9,8 +9,12 @@ Next up: Create element attributes.
 
 Next up: Write modified XML DOM to file, with original preserved in a backup directory.
 
++Next up: Manipulate data in front end (this would require that the front end exists!)
+
++Next up: Show rendering of images on front end, even for things that can not yet be manipulated
 
 
+Creating `Configuration` to read environment variables and provide that information when requested.
 
 2022-01-15
 
