@@ -30,6 +30,7 @@ In any event, there are configurations to keep track of:
 
 When a plotfile is about to be modified, there is a mechanism to back it up.
 
+# Parsing XML
 ## 2022-01-15
 
 There is now a `Luminaire` class, which reads and requires a `type` attribute, and sets an error state if that is not provided. Much of the infrastructure that is built into `Luminaire` will presumably be extracted into abstract classes when I need them to be shared by another Plot object class. Moved the `Startup` class out of the main server application file to have its own file and tests.
@@ -41,15 +42,16 @@ For each element in the DOM, the appropriate callback is invoked.
 
 Simple enough, but the test for it failed... intermittently, and only when run as part of the whole suite of tests. It turned out that the mocks in `ReadTest` were not being cleared, so when `TagRegistryTest` followed `ReadTest` in the test order, it was being run against the mock, which of course did not have the functionality in it. Solution was to apply the `@ExtendWith(MockKExtension::class)` annotation to `ReadTest`, which clears the mocks after each test.
 
-# 2022-01-13
+## 2022-01-13
 
 Now registering each element in the DOM.
 
-# 2022-01-13
+## 2022-01-13
 
 I need to read in XML and associate elements with objects, but for now I'll settle for seeing that I can read the file. I'm using `Read`'s use of the nascent `TagRegistry` as the hook to test that I can read an XML file. `Read` calls it for the root element in the DOM.
 
-# 2022-01-10
+# Startup
+## 2022-01-10
 
 I want to keep track of my thought process as I work through my _Theater_ project. I'm writing this first page after the fact, but hopefully I haven't lost track of too many details.
 
