@@ -11,7 +11,7 @@ Next up: Write modified XML DOM to file, with original preserved in a backup dir
 
 +Next up: Show rendering of images on front end, even for things that can not yet be manipulated
 
-# 2022-01-22
+## 2022-01-22
 
 This increment took forever. I might have tried to do too much at once. I'm not sure quite how I would have broken it down further.
 Perhaps a simpler backup scheme and/or not allowing it to be configurable.
