@@ -1,8 +1,6 @@
 I want to keep track of my thought process as I work through my _Theater_ project.
 
 
-Next up: Get filenames and storage directory from environment variables.
-
 Next up: Write element attributes.
 
 Next up: Create element attributes.
@@ -13,8 +11,23 @@ Next up: Write modified XML DOM to file, with original preserved in a backup dir
 
 +Next up: Show rendering of images on front end, even for things that can not yet be manipulated
 
+2022-01-22
 
-Creating `Configuration` to read environment variables and provide that information when requested.
+This increment took forever. I might have tried to do too much at once. I'm not sure quite how I would have broken it down further.
+Perhaps a simpler backup scheme and/or not allowing it to be configurable.
+
+In any event, there are configurations to keep track of:
+* a general data directory
+    * environment variable: `THEATER_PLOT_DIRECTORY`
+    * defaults to `TheaterPlot` within the users home directory
+* the backup directory
+    * set to `backup` within the general data directory
+* the filename of the source XML file
+    * environment variable: `THEATER_PLOT_FILENAME`
+    * defaults to `plotfile.xml`
+    * this is currently expected to be inside the general data directory
+
+When a plotfile is about to be modified, there is a mechanism to back it up.
 
 2022-01-15
 
