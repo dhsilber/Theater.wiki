@@ -15,6 +15,13 @@ Next up: Write modified XML DOM to file, with original preserved in a backup dir
 
 Original file is preserved in a backup directory.
 
+## 2022-01-
+
+I need to modify some data, but what is currently available is the `type` attribute for `Luminaire`, which I don't want to be arbitrarily 
+changing, as it needs to match up with the luminaire definitions.
+This seems like the time to start parsing more `Luminaire` attributes.
+I don't need the whole set, but `address` would be a useful thing to be able to easily edit.
+
 ## 2022-01-22
 
 This increment took forever. I might have tried to do too much at once. I'm not sure quite how I would have broken it down further.
