@@ -11,6 +11,7 @@ Next up: Write modified XML DOM to file, with original preserved in a backup dir
 
 +Next up: Show rendering of images on front end, even for things that can not yet be manipulated
 
+# Write modified XML DOM to file, with original preserved in a backup directory
 ## 2022-01-22
 
 This increment took forever. I might have tried to do too much at once. I'm not sure quite how I would have broken it down further.
@@ -29,11 +30,11 @@ In any event, there are configurations to keep track of:
 
 When a plotfile is about to be modified, there is a mechanism to back it up.
 
-# 2022-01-15
+## 2022-01-15
 
 There is now a `Luminaire` class, which reads and requires a `type` attribute, and sets an error state if that is not provided. Much of the infrastructure that is built into `Luminaire` will presumably be extracted into abstract classes when I need them to be shared by another Plot object class. Moved the `Startup` class out of the main server application file to have its own file and tests.
 
-# 2022-10-15
+## 2022-10-15
 
 Any class whose instances should be created for / associated with DOM elements will need to register a callback to handle that.
 For each element in the DOM, the appropriate callback is invoked.
