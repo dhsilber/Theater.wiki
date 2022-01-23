@@ -16,6 +16,9 @@ Next up: Write modified XML DOM to file, with original preserved in a backup dir
 Original file is preserved in a backup directory.
 
 ## 2022-01-
+Change the value of an attribute. (Is this where I write it?) (Is this where I add an attribute?)
+
+## 2022-01-23
 
 I need to modify some data, but what is currently available is the `type` attribute for `Luminaire`, which I don't want to be arbitrarily 
 changing, as it needs to match up with the luminaire definitions.
