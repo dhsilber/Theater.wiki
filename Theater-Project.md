@@ -11,7 +11,10 @@ Next up: Write modified XML DOM to file, with original preserved in a backup dir
 
 +Next up: Show rendering of images on front end, even for things that can not yet be manipulated
 
-# Write modified XML DOM to file, with original preserved in a backup directory
+# Write modified XML DOM to file
+
+Original file is preserved in a backup directory.
+
 ## 2022-01-22
 
 This increment took forever. I might have tried to do too much at once. I'm not sure quite how I would have broken it down further.
