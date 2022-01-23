@@ -39,7 +39,7 @@ There is now a `Luminaire` class, which reads and requires a `type` attribute, a
 Any class whose instances should be created for / associated with DOM elements will need to register a callback to handle that.
 For each element in the DOM, the appropriate callback is invoked.
 
-Simple enough, but the test for it failed... intermittently, and only when run as part of the whole suite of tests. It turned out that the mocks in `ReadTest` were not being cleared, so when `TagRegistryTest` followed `ReadTest` in the test order, it was being run against the mock, which of course did not have the functionality in it. Solution was to apply the `@ExtendWith(MockKExtension::class)` annotation to `ReadTest`.
+Simple enough, but the test for it failed... intermittently, and only when run as part of the whole suite of tests. It turned out that the mocks in `ReadTest` were not being cleared, so when `TagRegistryTest` followed `ReadTest` in the test order, it was being run against the mock, which of course did not have the functionality in it. Solution was to apply the `@ExtendWith(MockKExtension::class)` annotation to `ReadTest`, which clears the mocks after each test.
 
 # 2022-01-13
 
