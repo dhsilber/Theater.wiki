@@ -3,9 +3,17 @@ I want to keep track of my thought process as I work through my _Theater_ projec
 Next up: Manipulate data in front end (this would require that the front end exists!)
 
 +Next up: Show rendering of images on front end, even for things that can not yet be manipulated
-# Manipulate data in front end
 
-##2022-01-
+# Manipulate data in front end and save to back end file
+
+This epic will involve splitting out a common part of the `Luminaire` class and using it in both the JVM and JS projects.
+Theoretically, serialization will make the sharing of data easy.
+
+The the kotlin multiplatform architecture was chosen for this project to leverage the code sharing it promises.
+I am leery of the amount of extra effort it will take to build the front end with a non-standard (less mature?) language,
+but I am hopeful that there will be an overall benefit.
+
+## 2022-01-
 
 # Write modified XML DOM to file
 
