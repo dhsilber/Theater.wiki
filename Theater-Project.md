@@ -15,8 +15,10 @@ Next up: Write modified XML DOM to file, with original preserved in a backup dir
 
 Original file is preserved in a backup directory.
 
-## 2022-01-
-Write the DOM back to the XML file. The Read class is now Xml, with both reading and writing to be implemented in its companion object.
+## 2022-01-26
+Write the DOM back to the XML file. The `Read` class is now `Xml`, with both reading and writing implemented in its companion object.
+Changing Luminaire`'s `address` attribute triggers the write.
+(That is the only field that is currently able to be modified.)
 
 ## 2022-01-24
 Change the value of an attribute.
