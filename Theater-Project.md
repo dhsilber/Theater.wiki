@@ -4,7 +4,7 @@ Next up: Manipulate data in front end (this would require that the front end exi
 
 +Next up: Show rendering of images on front end, even for things that can not yet be manipulated
 
-# Manipulate data in front end and save to back end file
+# Manipulate data in front end and send to back end
 
 This epic will involve splitting out a common part of the `Luminaire` class and using it in both the JVM and JS projects.
 Theoretically, serialization will make the sharing of data easy.
