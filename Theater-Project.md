@@ -1,15 +1,11 @@
 I want to keep track of my thought process as I work through my _Theater_ project.
 
-
-Next up: Write element attributes.
-
-Next up: Create element attributes.
-
-Next up: Write modified XML DOM to file, with original preserved in a backup directory.
-
-+Next up: Manipulate data in front end (this would require that the front end exists!)
+Next up: Manipulate data in front end (this would require that the front end exists!)
 
 +Next up: Show rendering of images on front end, even for things that can not yet be manipulated
+# Manipulate data in front end
+
+##2022-01-
 
 # Write modified XML DOM to file
 
