@@ -4,6 +4,8 @@ Next up: Manipulate data in front end (this would require that the front end exi
 
 +Next up: Show rendering of images on front end, even for things that can not yet be manipulated
 
++Next up: Identify (mark in UI) fields that are in an error state
+
 # Manipulate data in front end and send to back end
 
 This epic will involve splitting out a common part of the `Luminaire` class and using it in both the JVM and JS projects.
@@ -14,6 +16,16 @@ I am leery of the amount of extra effort it will take to build the front end wit
 but I am hopeful that there will be an overall benefit.
 
 ## 2022-01-
+
+# Wall
+
+I wrote the above intro for my next epic, then got stuck trying to choose the technology for the web part. I'm waiting on access to the kotlin slack so that I can hopefully pick the brains of people who can show me the way. I had expected to lay all the groundwork, then build back end and front end for each class of object together, but that doesn't seem to be happening.
+
+`Wall` will be the second type of TheaterPlot object, so this is where common functionality is lifted off of `Luminaire` and made more general.
+
+## 2022-01-29
+Added `Wall`. Lifted factory code from `Luminaire` into `CreateWithElement` and used it for both `Luminaire` and `Wall`.
+`Luminaire` and `Wall` now both inherit from `Elemental`, so that they have a common type.
 
 # Write modified XML DOM to file
 
