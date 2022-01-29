@@ -15,7 +15,7 @@ The the kotlin multiplatform architecture was chosen for this project to leverag
 I am leery of the amount of extra effort it will take to build the front end with a non-standard (less mature?) language,
 but I am hopeful that there will be an overall benefit.
 
-## 2022-01-
+## (On hold until I learn how to test kotlin/React components.)
 
 # Wall
 
