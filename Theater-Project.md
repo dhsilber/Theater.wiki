@@ -23,9 +23,20 @@ I wrote the above intro for my next epic, then got stuck trying to choose the te
 
 `Wall` will be the second type of TheaterPlot object, so this is where common functionality is lifted off of `Luminaire` and made more general.
 
+## 2022-02-01
+Time to start drawing SVG. 
+Pulled in enough code from the old project to create and write an SVG file.
+Write is triggered by hitting an endpoint.
+
+Since there are now two DOMs floating around, renamed all the elements to xmlElement or svgElement, depending.
+`CreateWithElement` turned into `CreateWithXmlElement` and `Element` turned into `XmlElement`.
+
+## 2022-01-30
+Added parsing of attributes to `Wall`. Built out more in Elemental to support that.
+
 ## 2022-01-29
 Added `Wall`. Lifted factory code from `Luminaire` into `CreateWithElement` and used it for both `Luminaire` and `Wall`.
-`Luminaire` and `Wall` now both inherit from `Elemental`, so that they have a common type.
+`Luminaire` and `Wall` now both inherit from `Elemental`, so that they have a common type. 
 
 # Write modified XML DOM to file
 
