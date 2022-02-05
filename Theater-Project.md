@@ -24,7 +24,7 @@ I wrote the above intro for my next epic, then got stuck trying to choose the te
 `Wall` will be the second type of TheaterPlot object, so this is where common functionality is lifted off of `Luminaire` and made more general.
 
 ## 2022-02-01
-Time to start drawing SVG. 
+I'm now drawing `Wall`s. 
 Pulled in enough code from the old project to create and write an SVG file.
 Write is triggered by hitting an endpoint.
 
