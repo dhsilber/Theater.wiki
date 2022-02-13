@@ -1,25 +1,33 @@
 I want to keep track of my thought process as I work through my _Theater_ project.
 
-Next up: Manipulate data in front end (this would require that the front end exists!)
-
-+Next up: Show rendering of images on front end, even for things that can not yet be manipulated
++Next up: Show rendering of images, even for things that can not yet be manipulated
 
 +Next up: Identify (mark in UI) fields that are in an error state
 
-# Manipulate data in front end and send to back end
+# Button to generate SVG image.
+
+I'll want the button off of the canvas, so I should make some kind of toolbar/grouping panel to the side.
+
+# ~Manipulate data in front end and send to back end~ Compose Desktop
 
 This epic will involve splitting out a common part of the `Luminaire` class and using it in both the JVM and JS projects.
 Theoretically, serialization will make the sharing of data easy.
 
-The the kotlin multiplatform architecture was chosen for this project to leverage the code sharing it promises.
+The kotlin multiplatform architecture was chosen for this project to leverage the code sharing it promises.
 I am leery of the amount of extra effort it will take to build the front end with a non-standard (less mature?) language,
 but I am hopeful that there will be an overall benefit.
 
-## (On hold until I learn how to test kotlin/React components.)
+## 2022-02-13
+
+I've now discovered Compose Desktop, which looks like a much better fit for this project.
+This means I'm discarding the whole idea of front-end/back-end.
+I only need to have the one executable, so no need for serializing and sending data.
+
+I spent a lot of time fighting with JVM configurations to make the app and tests both run, but that might have had more to do with Big Sur screwing up Java on MacOS.
 
 # Wall
 
-I wrote the above intro for my next epic, then got stuck trying to choose the technology for the web part. I'm waiting on access to the kotlin slack so that I can hopefully pick the brains of people who can show me the way. I had expected to lay all the groundwork, then build back end and front end for each class of object together, but that doesn't seem to be happening.
+I wrote the (beginning of the) above intro for my next epic, then got stuck trying to choose the technology for the web part. I'm waiting on access to the kotlin slack so that I can hopefully pick the brains of people who can show me the way. I had expected to lay all the groundwork, then build back end and front end for each class of object together, but that doesn't seem to be happening.
 
 `Wall` will be the second type of TheaterPlot object, so this is where common functionality is lifted off of `Luminaire` and made more general.
 
