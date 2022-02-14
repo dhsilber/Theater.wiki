@@ -8,6 +8,14 @@ I want to keep track of my thought process as I work through my _Theater_ projec
 
 I'll want the button off of the canvas, so I should make some kind of toolbar/grouping panel to the side.
 
+## 2022-02-
+
+This required adding the Batik library to allow me to re-enable the existing `Svg` class.
+
+Adding the button and getting it to trigger `Svg.write()` was trivial. What I don't know how to do is to write a unit test for this functionality.
+
+I likely want to continue trying to find a composable container for a toolbar that is more visually separate from the canvas area.
+
 # ~Manipulate data in front end and send to back end~ Compose Desktop
 
 This epic will involve splitting out a common part of the `Luminaire` class and using it in both the JVM and JS projects.
