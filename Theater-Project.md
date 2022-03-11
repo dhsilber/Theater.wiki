@@ -16,7 +16,7 @@ Adding the button and getting it to trigger `Svg.write()` was trivial.
 What I don't know how to do is to write a unit test for this functionality.
 
 ... I did eventually figure out out to write a unit test for the effects of a button click.
-A lot of the assertions are not yet implemented but the thing where it fires off a click event is there.
+A lot of the compose desktop test assertions are not yet implemented but the thing where it fires off a click event is there.
 
 I likely want to continue trying to find a composable container for a toolbar that is more visually separate from the canvas area.
 
