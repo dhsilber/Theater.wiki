@@ -12,9 +12,16 @@ I'll want the button off of the canvas, so I should make some kind of toolbar/gr
 
 This required adding the Batik library to allow me to re-enable the existing `Svg` class.
 
-Adding the button and getting it to trigger `Svg.write()` was trivial. What I don't know how to do is to write a unit test for this functionality.
+Adding the button and getting it to trigger `Svg.write()` was trivial.
+What I don't know how to do is to write a unit test for this functionality.
+
+... I did eventually figure out out to write a unit test for the effects of a button click.
+A lot of the assertions are not yet implemented but the thing where it fires off a click event is there.
 
 I likely want to continue trying to find a composable container for a toolbar that is more visually separate from the canvas area.
+
+Committing this change is taking forever because I have discovered a bunch of tests that fail intermittently, depending on what order they are invoked and there is a lot going on in my life that is taking precedence over this project.
+I tracked down the syntax to tell the JUnit4 (why is JetBrains stuck in 2011?) test runner what order to run tests in, and now I am slowly working my way through the offending tests.
 
 # ~Manipulate data in front end and send to back end~ Compose Desktop
 
