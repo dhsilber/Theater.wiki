@@ -23,7 +23,8 @@ I likely want to continue trying to find a composable container for a toolbar th
 Committing this change is taking forever because I have discovered a bunch of tests that fail intermittently, depending on what order they are invoked and there is a lot going on in my life that is taking precedence over this project.
 I tracked down the syntax to tell the JUnit4 (why is JetBrains stuck in 2011?) test runner what order to run tests in, and now I am slowly working my way through the offending tests.
 
-# ~Manipulate data in front end and send to back end~ Compose Desktop
+# Compose Desktop
+(Was: **~Manipulate data in front end and send to back end~**)
 
 This epic will involve splitting out a common part of the `Luminaire` class and using it in both the JVM and JS projects.
 Theoretically, serialization will make the sharing of data easy.
