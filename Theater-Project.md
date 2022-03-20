@@ -12,9 +12,11 @@ Next up: **`venue`** epic
 
 # `Venue` Epic
 
-## Show `Venue` information in box next to drawing
+## Show `Venue` info in box
 
-This step should not attempt to edit data
+The box should be to the right of the drawing.
+
+This step should not attempt to edit data.
 
 ## 2022-03-20 - Read venue info
 
