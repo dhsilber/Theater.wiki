@@ -10,6 +10,20 @@ Next up: **`venue`** epic
 
 +Next up: Identify (mark in UI) fields that are in an error state
 
+# `Venue` Epic
+
+## Show `Venue` information in box next to drawing
+
+This step should not attempt to edit data
+
+## 2022-03-20 - Read venue info
+
+Reading in the **`venue`** entity is straightforward. I took the opportunity to clean up the other two entities and their tests.
+
+Application window now uses Venue information as the title of the window.
+
+I suspect I'm going to have to refactor the entities to keep per-attribute error information in order to support the data display and input, but I'm not there yet and I'm not going to borrow that trouble - it might be that when I get there I'll see another way to handle it.
+
 # Button to toggle drawing `wall`s into canvas
 
 Eventually, I'll want each type of drawable entity to have a multifunction control, but let's start small.
