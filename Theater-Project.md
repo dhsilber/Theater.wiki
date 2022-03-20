@@ -1,12 +1,28 @@
 I want to keep track of my thought process as I work through my _Theater_ project.
 
+Next up: **`venue`** epic
+1. Read Venue information. 
+1. Button to show venue information in box to side
+1. Should any of the venue information be editable at this stage?
+1. Use venue dimensions to scale **`wall`** coordinates to fit into available drawing space
+
 +Next up: Show rendering of images, even for things that can not yet be manipulated
 
 +Next up: Identify (mark in UI) fields that are in an error state
 
+# Button to toggle drawing `wall`s into canvas
+
+Eventually, I'll want each type of drawable entity to have a multifunction control, but let's start small.
+
 # Button to generate SVG image.
 
 I'll want the button off of the canvas, so I should make some kind of toolbar/grouping panel to the side.
+
+## 2022-03-20
+
+Much of this work was already done. I just needed to hoist the state out of `WallButton` and pass it into `Display.display()`.
+
+Lots of this code needs to be cleaned up, but also I don't want to delete the commented-out bits because I am still learning so much about Compose and spending so little time on it. As I use those constructs in the code, the comments I'm keeping as examples can go away.
 
 ## 2022-03-19
 
