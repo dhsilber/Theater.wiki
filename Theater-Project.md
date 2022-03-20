@@ -1,6 +1,6 @@
 I want to keep track of my thought process as I work through my _Theater_ project.
 
-Next up: **`venue`** epic
+Currently working on: **`Venue`** epic
 1. Read Venue information. 
 1. Button to show venue information in box to side
 1. Should any of the venue information be editable at this stage?
