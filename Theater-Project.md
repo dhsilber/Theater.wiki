@@ -12,9 +12,11 @@ Next up: **`venue`** epic
 
 # `Venue` Epic
 
-## Show `Venue` info in box
+## Show `Venue` info
 
-The box should be to the right of the drawing.
+Data should be laid out in a box to the right of the drawing.
+
+I'll need a button to toggle the box in and out of existence.
 
 This step should not attempt to edit data.
 
