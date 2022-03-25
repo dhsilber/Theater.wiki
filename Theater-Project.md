@@ -1,7 +1,9 @@
 I want to keep track of my thought process as I work through my _Theater_ project.
 
-Currently working on: **`Venue`** epic
-1. Read Venue information. 
+Currently working on: whatever strikes my fancy
+
+**`Venue`** epic
+1. Read Venue information. -done
 1. Button to show venue information in box to side
 1. Should any of the venue information be editable at this stage?
 1. Use venue dimensions to scale **`wall`** coordinates to fit into available drawing space
@@ -19,6 +21,16 @@ Data should be laid out in a box to the right of the drawing.
 I'll need a button to toggle the box in and out of existence.
 
 This step should not attempt to edit data.
+
+## 2022-03-24 - Parse `Proscenium`
+
+Reading in the **`proscenium`** entity is straightforward. I took the opportunity to clean up the tests for all the entities.
+
+Made all the numbers be `Float` (some had been `Double`) which simplifies the Compose drawing and doesn't hurt the SVG drawing.
+
+Extracted the per-type-of-entity compose drawing code into `DrawEntitiesCompose`, which has a single function for displaying all of the drawable entities and a draw function to extend each type of drawable entity.
+
+Did the equivalent for SVG (in `DrawEntitiesSvg`), so now both methods of drawing have similar work-flows and it will be easier to keep them in sync.
 
 ## 2022-03-20 - Read venue info
 
