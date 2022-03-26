@@ -1,9 +1,18 @@
 I want to keep track of my thought process as I work through my _Theater_ project.
 
-## 2022-03 - Parse `LuminaireDefinition`
+## 2022-03- - Parse `Luminaire`
+
+A subset of **`luminaire`** was the first entity I implemented.
+Now is the time to fill in the rest of it.
+
+One requirement I can now enforce is that a `Luminaire`'s type needs to match a `LuminaireDefinition`.
+
+## 2022-03-26 - Parse `LuminaireDefinition`
 
 This entity is a bit of a different kind of thing.
-They are not drawn themselves, but rather serve as templates for drawing **`Luminaire`**s.
+They are not drawn themselves, but rather serve as templates when drawing a **`Luminaire`** .
+
+This went totally smoothly - no surprises.
 
 ## 2022-03-26 - Parse `Pipe`
 
