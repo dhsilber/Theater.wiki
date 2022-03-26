@@ -11,3 +11,28 @@
 * Luminaire missing various attributes sets error state, but what do we do with that information?
 * There ought to be a more streamlined way of dealing with parsing XML element attributes into TheaterPlot entities.
 * I don't know how to test the color of a Composable.
+
+
+Work thought of, but not yet done: 
+
+Currently working on: whatever strikes my fancy
+
+**`Venue`** epic
+1. Read Venue information. -done
+1. Button to show venue information in box to side
+1. Should any of the venue information be editable at this stage?
+1. Use venue dimensions to scale **`wall`** coordinates to fit into available drawing space
+
++Next up: Show rendering of images, even for things that can not yet be manipulated
+
++Next up: Identify (mark in UI) fields that are in an error state
+
+# `Venue` Epic
+
+## Show `Venue` info
+
+Data should be laid out in a box to the right of the drawing.
+
+I'll need a button to toggle the box in and out of existence.
+
+This step should not attempt to edit data.
