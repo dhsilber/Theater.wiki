@@ -1,5 +1,13 @@
 I want to keep track of my thought process as I work through my _Theater_ project.
 
+# Achieve Parity With Old `TheaterDesign`
+
+There are a lot of new things I would like to do with this software, but first I need to get it to be generating SVG drawings
+like the old software did.
+I am also (mostly) displaying the drawing in the app, but only where it will not slow me down.
+
+The first drawings I want to be able to generate are the overall plan view and the per-pipe detail view.
+
 ## 2022-03- - Parse `Luminaire`
 
 A subset of **`luminaire`** was the first entity I implemented.
