@@ -1,8 +1,11 @@
 I want to keep track of my thought process as I work through my _Theater_ project.
 
+## 2022-03 - Parse `LuminaireDefinition`
 
+This entity is a bit of a different kind of thing.
+They are not drawn themselves, but rather serve as templates for drawing **`Luminaire`**s.
 
-## 2022-03-26 - Parse Pipe
+## 2022-03-26 - Parse `Pipe`
 
 This was supposed to be the proverbial slam-dunk. 
 I have entities down pat, so creating a new one is a straightforward matter of replicating the pattern of the existing entities.
