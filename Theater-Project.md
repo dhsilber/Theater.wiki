@@ -22,6 +22,16 @@ I'll need a button to toggle the box in and out of existence.
 
 This step should not attempt to edit data.
 
+## 2022-03- - Parse Pipe
+
+This was supposed to be the proverbial slam-dunk. 
+I have entities down pat, so creating a new one is a straightforward matter of replicating the pattern of the existing entities.
+
+Except.
+
+Because I was constructing my previous plotfile XML by hand, I had made it as easy to work with by making the proscenium the origin for rooms that have one.
+This is the first of the entities that uses the proscenium as the origin and now I need to implement a whole lot of new drawing logic. 
+
 ## 2022-03-24 - Parse `Proscenium`
 
 Reading in the **`proscenium`** entity is straightforward. I took the opportunity to clean up the tests for all the entities.
