@@ -1,36 +1,20 @@
 I want to keep track of my thought process as I work through my _Theater_ project.
 
-Currently working on: whatever strikes my fancy
 
-**`Venue`** epic
-1. Read Venue information. -done
-1. Button to show venue information in box to side
-1. Should any of the venue information be editable at this stage?
-1. Use venue dimensions to scale **`wall`** coordinates to fit into available drawing space
 
-+Next up: Show rendering of images, even for things that can not yet be manipulated
-
-+Next up: Identify (mark in UI) fields that are in an error state
-
-# `Venue` Epic
-
-## Show `Venue` info
-
-Data should be laid out in a box to the right of the drawing.
-
-I'll need a button to toggle the box in and out of existence.
-
-This step should not attempt to edit data.
-
-## 2022-03- - Parse Pipe
+## 2022-03-26 - Parse Pipe
 
 This was supposed to be the proverbial slam-dunk. 
 I have entities down pat, so creating a new one is a straightforward matter of replicating the pattern of the existing entities.
 
 Except.
 
-Because I was constructing my previous plotfile XML by hand, I had made it as easy to work with by making the proscenium the origin for rooms that have one.
+Because I was constructing my previous plotfile XML by hand, I had made it easier to work with by making the proscenium the origin for rooms that have one.
 This is the first of the entities that uses the proscenium as the origin and now I need to implement a whole lot of new drawing logic. 
+
+Nope. I just need to reorient the pipes by adjusting their base x,y,z numbers based on the location of the proscenium, if there is one.
+
+Also, added AssertJ to project and switched some test files to use more expressive assertions. (E.g. soft assertions and `containsExactly()`)
 
 ## 2022-03-24 - Parse `Proscenium`
 
