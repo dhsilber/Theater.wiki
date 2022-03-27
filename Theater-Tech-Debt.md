@@ -8,6 +8,7 @@
 * SVG drawing needs to be streamlined - likely needs a class to gather up all the bits of data required to make an element
 * In general, testing of drawing stuff is lacking.
 * Luminaire `type` needs to match a luminaire-definition name.
+* Luminaire location is currently a number. When I again support Truss, I'll need location to be a string so that it can also specify a vertex.
 * Luminaire missing various attributes sets error state, but what do we do with that information?
 * There ought to be a more streamlined way of dealing with parsing XML element attributes into TheaterPlot entities.
 * I don't know how to test the color of a Composable.
