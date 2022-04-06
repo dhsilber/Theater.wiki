@@ -8,12 +8,21 @@ I am also (mostly) displaying the drawing in the app, but only where it will not
 
 The first drawings I want to be able to generate are the overall plan view and the per-pipe detail view.
 
-## 2022-03- - Parse `Luminaire`
+## 2022-04-05 - Point enhancements
+
+In preparation for scaling the drawings, added to Point so that it tracks the largest and smallest coordinates.
+
+Make Wall deal in points, rather than x & y coordinates. This leads to a more natural Canvas drawing.
+
+## 2022-03-31 - Parse `Luminaire`
 
 A subset of **`luminaire`** was the first entity I implemented.
 Now is the time to fill in the rest of it.
 
 One requirement I can now enforce is that a `Luminaire`'s type needs to match a `LuminaireDefinition`.
+
+I am marking the position of a Luminaire on a Pipe, but not yet drawing in the associated icon. It should be a straightforward thing to do
+for the SVG drawing, but I'll need to figure out how to display in the Compose Canvas, the SVG data from a LuminaireDefinition.
 
 ## 2022-03-26 - Parse `LuminaireDefinition`
 
