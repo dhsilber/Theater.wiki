@@ -8,7 +8,19 @@ I am also (mostly) displaying the drawing in the app, but only where it will not
 
 The first drawings I want to be able to generate are the overall plan view and the per-pipe detail view.
 
-## 2022-04-05 - Point enhancements
+## 2022-04-05 - SetPiece
+
+The next bits of work should be all about drawing better pictures: scaling Canvas drawings, fitting SVG drawings to paper size, displaying Luminaire icons, adding legends, creating drawings showing the details of a Pipe and its contents, creating drawings that show
+elevations other than the plan view, etc.
+
+Today, however, I'm a bit under the weather and not up for anything that requires research or real thinking, so I created the entity for `SetPiece`.
+A SetPiece collects a bunch of set elements into a single unit.
+Until it gets dependents, SetPiece is the simplest possible entity, just a single point, so it was just the project for the evening.
+
+I also converted some tests to use soft assertions where they made sense and am generally moving everything to use AssertJ.
+Mostly done are LuminaireTest, LuminaireDefinitionTest, PipeTest, SetPieceTest, and WallTest. I still need to figure out what the AssertJ equivalent to assertIs() is.
+
+## 2022-04-04 - Point enhancements
 
 In preparation for scaling the drawings, added to Point so that it tracks the largest and smallest coordinates.
 
