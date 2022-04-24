@@ -8,6 +8,12 @@ I am also (mostly) displaying the drawing in the app, but only where it will not
 
 The first drawings I want to be able to generate are the overall plan view and the per-pipe detail view.
 
+## 2022-04-?? - SetPlatform
+
+A platform that is part of a temporary set. It should be a child of a SetPiece.
+
+Again, not a lot of time for this, but let's see what I can knock out in the time I've got.
+
 ## 2022-04-05 - SetPiece
 
 The next bits of work should be all about drawing better pictures: scaling Canvas drawings, fitting SVG drawings to paper size, displaying Luminaire icons, adding legends, creating drawings showing the details of a Pipe and its contents, creating drawings that show
