@@ -8,9 +8,11 @@ I am also (mostly) displaying the drawing in the app, but only where it will not
 
 The first drawings I want to be able to generate are the overall plan view and the per-pipe detail view.
 
-## 2022-04-?? - SetPlatform
+## 2022-05-16 - SetPlatform & Shape
 
-A platform that is part of a temporary set. It should be a child of a SetPiece.
+SetPlatform is a platform that is part of a temporary theatrical set. It should be a child of a SetPiece.
+
+It contains a Shape entity which currently 
 
 Again, not a lot of time for this, but let's see what I can knock out in the time I've got.
 
