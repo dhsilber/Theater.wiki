@@ -14,6 +14,8 @@ SetPlatform is a platform that is part of a temporary theatrical set. It should 
 
 It contains a Shape entity which currently can only be a rectangle, but will likely support circles and polygons at some point.
 
+As part of this, I tweaked how the various points work.
+
 ## 2022-04-05 - SetPiece
 
 The next bits of work should be all about drawing better pictures: scaling Canvas drawings, fitting SVG drawings to paper size, displaying Luminaire icons, adding legends, creating drawings showing the details of a Pipe and its contents, creating drawings that show
