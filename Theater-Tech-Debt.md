@@ -1,3 +1,5 @@
+* Pipes look like they are off by a bit on the Y-axis. It's hard to tell until I implement a reference grid.
+
 * For any new type of entity:
   1. Create test. `VenueTest.kt` is currently the best one to steal from.
   1. Create entity.
