@@ -12,9 +12,7 @@ The first drawings I want to be able to generate are the overall plan view and t
 
 SetPlatform is a platform that is part of a temporary theatrical set. It should be a child of a SetPiece.
 
-It contains a Shape entity which currently 
-
-Again, not a lot of time for this, but let's see what I can knock out in the time I've got.
+It contains a Shape entity which currently can only be a rectangle, but will likely support circles and polygons at some point.
 
 ## 2022-04-05 - SetPiece
 
