@@ -13,7 +13,7 @@ Represents coordinates relative to the origin of a venue, which is in the top le
 ## StagePoint
 
 If a venue includes a stage with a proscenium, it is convenient to use the center of the proscenium opening (at floor level) as
-the origin for anything which is stage-centric.
+the origin for anything which is stage-centric. Also, y values increase as one goes upstage.
 
 **StagePoint** provides its location as a **VenuePoint**, offsetting it by the **Proscenium**'s location if one is defined.
 
