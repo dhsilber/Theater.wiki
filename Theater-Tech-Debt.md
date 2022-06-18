@@ -1,3 +1,5 @@
+As of compose-jb 1.1.1, a bunch of tests fail, where they didn't in 1.1.0
+
 * Pipes look like they are off by a bit on the Y-axis. It's hard to tell until I implement a reference grid.
 
 * For any new type of entity:
